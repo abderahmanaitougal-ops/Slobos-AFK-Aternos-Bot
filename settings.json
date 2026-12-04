@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "AITOUGAL.aternos.me",
-    "port": 51284,
+    "ip": "aitougal.aternos.me",
+    "port": 52250,
     "version": "",
     "try-creative": false
   },
